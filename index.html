@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <title>A thousand pieces. One portrait.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="stage" role="img" aria-label="Thousands of glowing particles gather to form a portrait"></canvas>
+
+  <p id="note" class="note" hidden></p>
+
+  <div class="tune" id="tune" hidden>
+    <label>Density <output id="outDensity"></output>
+      <input id="rngDensity" type="range" min="5000" max="40000" step="1000">
+    </label>
+    <label>Particle size <output id="outSize"></output>
+      <input id="rngSize" type="range" min="0.6" max="1.6" step="0.05" value="1">
+    </label>
+  </div>
+
+  <nav class="controls" aria-label="Animation controls">
+    <button id="btnReplay" class="primary" type="button">Replay</button>
+    <button id="btnDisperse" type="button">Disperse</button>
+    <button id="btnPause" type="button" aria-pressed="false">Pause</button>
+    <button id="btnTune" type="button" aria-expanded="false" aria-controls="tune">Tune</button>
+  </nav>
+
+  <script src="js/portrait-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
